@@ -1,8 +1,10 @@
-<img src="assets/banner.svg" alt="Wajdi: I build connected hardware and the apps around it" width="100%">
+<img src="assets/banner.svg" alt="Wajdi: automation QA and DevOps engineer, ESP32 and IoT maker for fun" width="100%">
 
-I like projects that cross the line between hardware and software: a board on the desk, an app on the phone, and a backend that ties them together.
+I work in automation QA and DevOps: automated tests, and pipelines that run them on every change.
 
-**Building now:** [my own JARVIS](https://github.com/wavindi/jarvis-arc-reactor), an Android AI companion with a wearable arc reactor that lights up over Bluetooth.
+Outside of that, my hobby is ESP32 and IoT: a board on the desk, an app on the phone, and a backend that ties them together.
+
+**Building for fun:** [my own JARVIS](https://github.com/wavindi/jarvis-arc-reactor), an Android AI companion with a wearable arc reactor that lights up over Bluetooth.
 
 ### Projects
 
