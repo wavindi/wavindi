@@ -1,0 +1,19 @@
+<img src="assets/banner.svg" alt="Wajdi: I build connected hardware and the apps around it" width="100%">
+
+I like projects that cross the line between hardware and software: a board on the desk, an app on the phone, and a backend that ties them together.
+
+**Building now:** [my own JARVIS](https://github.com/wavindi/jarvis-arc-reactor), an Android AI companion with a wearable arc reactor that lights up over Bluetooth.
+
+### Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**jarvis-arc-reactor**](https://github.com/wavindi/jarvis-arc-reactor) | AI companion app that drives a wearable arc reactor | ESP32-C3, Flutter, FastAPI |
+| [**usage-monitor**](https://github.com/wavindi/usage-monitor) | Windows widget showing how much Claude and ChatGPT usage is left | C#, WPF |
+| [**elearning-platform**](https://github.com/wavindi/elearning-platform) | Arabic and English maths platform for teachers, parents and students | FastAPI, JavaScript, SQLite |
+| [**washwash**](https://github.com/wavindi/washwash) | Car-wash booking with client, owner and admin portals | React Native, Expo, Supabase |
+| [**scroller**](https://github.com/wavindi/scroller) | Bluetooth controller that turns button presses into scrolls and likes | ESP32-C3, Arduino |
+
+### Tools I use
+
+![ESP32](https://img.shields.io/badge/ESP32-0b2a3a?style=for-the-badge&logo=espressif&logoColor=5fe3ff) ![Arduino](https://img.shields.io/badge/Arduino-0b2a3a?style=for-the-badge&logo=arduino&logoColor=5fe3ff) ![Flutter](https://img.shields.io/badge/Flutter-0b2a3a?style=for-the-badge&logo=flutter&logoColor=5fe3ff) ![Python](https://img.shields.io/badge/Python-0b2a3a?style=for-the-badge&logo=python&logoColor=5fe3ff) ![FastAPI](https://img.shields.io/badge/FastAPI-0b2a3a?style=for-the-badge&logo=fastapi&logoColor=5fe3ff) ![TypeScript](https://img.shields.io/badge/TypeScript-0b2a3a?style=for-the-badge&logo=typescript&logoColor=5fe3ff) ![React Native](https://img.shields.io/badge/React_Native-0b2a3a?style=for-the-badge&logo=react&logoColor=5fe3ff) ![Supabase](https://img.shields.io/badge/Supabase-0b2a3a?style=for-the-badge&logo=supabase&logoColor=5fe3ff)

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Wajdi: connected hardware and the apps around it"><style>.spin{animation:s 60s linear infinite}.pulse{animation:p 3.5s ease-in-out infinite}@keyframes s{to{transform:rotate(360deg)}}@keyframes p{50%{opacity:.78}}@media (prefers-reduced-motion:reduce){.spin,.pulse{animation:none}}text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}</style><defs><radialGradient id="bg"><stop offset="0" stop-color="#0d3a4f"/><stop offset=".55" stop-color="#071a26"/><stop offset="1" stop-color="#03090f"/></radialGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#fff"/><stop offset=".38" stop-color="#d9fbff"/><stop offset=".72" stop-color="#5fe3ff"/><stop offset="1" stop-color="#0fa3d1"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#5fe3ff" stop-opacity=".75"/><stop offset=".5" stop-color="#19b5e6" stop-opacity=".25"/><stop offset="1" stop-color="#19b5e6" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93a9b8"/><stop offset=".3" stop-color="#3a4d5b"/><stop offset=".6" stop-color="#1c2a35"/><stop offset="1" stop-color="#7890a0"/></linearGradient>
+<linearGradient id="coil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9f8ff"/><stop offset="1" stop-color="#2cc4ef"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="bb"><stop offset="0" stop-color="#050d14"/><stop offset="1" stop-color="#0a2a3a"/></linearGradient><clipPath id="c"><rect width="1200" height="320" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="320" fill="url(#bb)"/><circle cx="985" cy="160" r="190" fill="none" stroke="#5fe3ff" stroke-opacity="0.16"/><circle cx="985" cy="160" r="260" fill="none" stroke="#5fe3ff" stroke-opacity="0.1"/><circle cx="985" cy="160" r="340" fill="none" stroke="#5fe3ff" stroke-opacity="0.07"/><circle cx="985" cy="160" r="430" fill="none" stroke="#5fe3ff" stroke-opacity="0.05"/><g transform="translate(985 160) scale(.33)"><circle r="470" fill="url(#halo)" opacity=".7"/>
+<circle r="385" fill="none" stroke="url(#metal)" stroke-width="42"/>
+<circle r="408" fill="none" stroke="#b9d3e0" stroke-opacity=".35" stroke-width="3"/>
+<circle r="352" fill="#06131c"/>
+<circle cx="380.3" cy="60.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="343.0" cy="174.8" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="272.2" cy="272.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="174.8" cy="343.0" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="60.2" cy="380.3" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-60.2" cy="380.3" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-174.8" cy="343.0" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-272.2" cy="272.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-343.0" cy="174.8" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-380.3" cy="60.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-380.3" cy="-60.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-343.0" cy="-174.8" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-272.2" cy="-272.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-174.8" cy="-343.0" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="-60.2" cy="-380.3" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="60.2" cy="-380.3" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="174.8" cy="-343.0" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="272.2" cy="-272.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="343.0" cy="-174.8" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="380.3" cy="-60.2" r="6" fill="#0b161e" stroke="#9fb6c4" stroke-opacity=".5" stroke-width="1.5"/>
+<g class="spin"><g filter="url(#glow)"><path d="M-75.1 -325.4A334 334 0 0 1 75.1 -325.4L57.6 -249.4A256 256 0 0 0 -57.6 -249.4Z" fill="url(#coil)"/><path d="M130.5 -307.4A334 334 0 0 1 252.1 -219.1L193.2 -168.0A256 256 0 0 0 100.0 -235.6Z" fill="url(#coil)"/><path d="M286.3 -172.0A334 334 0 0 1 332.7 -29.1L255.0 -22.3A256 256 0 0 0 219.4 -131.8Z" fill="url(#coil)"/><path d="M332.7 29.1A334 334 0 0 1 286.3 172.0L219.4 131.8A256 256 0 0 0 255.0 22.3Z" fill="url(#coil)"/><path d="M252.1 219.1A334 334 0 0 1 130.5 307.4L100.0 235.6A256 256 0 0 0 193.2 168.0Z" fill="url(#coil)"/><path d="M75.1 325.4A334 334 0 0 1 -75.1 325.4L-57.6 249.4A256 256 0 0 0 57.6 249.4Z" fill="url(#coil)"/><path d="M-130.5 307.4A334 334 0 0 1 -252.1 219.1L-193.2 168.0A256 256 0 0 0 -100.0 235.6Z" fill="url(#coil)"/><path d="M-286.3 172.0A334 334 0 0 1 -332.7 29.1L-255.0 22.3A256 256 0 0 0 -219.4 131.8Z" fill="url(#coil)"/><path d="M-332.7 -29.1A334 334 0 0 1 -286.3 -172.0L-219.4 -131.8A256 256 0 0 0 -255.0 -22.3Z" fill="url(#coil)"/><path d="M-252.1 -219.1A334 334 0 0 1 -130.5 -307.4L-100.0 -235.6A256 256 0 0 0 -193.2 -168.0Z" fill="url(#coil)"/></g>
+<path d="M-35.1 -249.5L-47.0 -334.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M-11.9 -251.7L-15.9 -337.6" stroke="#0a3346" stroke-width="7"/>
+<path d="M11.9 -251.7L15.9 -337.6" stroke="#0a3346" stroke-width="7"/>
+<path d="M35.1 -249.5L47.0 -334.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M118.3 -222.5L158.7 -298.4" stroke="#0a3346" stroke-width="7"/>
+<path d="M138.4 -210.6L185.6 -282.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M157.6 -196.7L211.3 -263.8" stroke="#0a3346" stroke-width="7"/>
+<path d="M175.1 -181.3L234.8 -243.1" stroke="#0a3346" stroke-width="7"/>
+<path d="M226.5 -110.5L303.8 -148.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M235.7 -89.1L316.2 -119.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M243.1 -66.5L326.0 -89.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M248.2 -43.8L332.9 -58.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M248.2 43.8L332.9 58.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M243.1 66.5L326.0 89.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M235.7 89.1L316.2 119.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M226.5 110.5L303.8 148.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M175.1 181.3L234.8 243.1" stroke="#0a3346" stroke-width="7"/>
+<path d="M157.6 196.7L211.3 263.8" stroke="#0a3346" stroke-width="7"/>
+<path d="M138.4 210.6L185.6 282.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M118.3 222.5L158.7 298.4" stroke="#0a3346" stroke-width="7"/>
+<path d="M35.1 249.5L47.0 334.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M11.9 251.7L15.9 337.6" stroke="#0a3346" stroke-width="7"/>
+<path d="M-11.9 251.7L-15.9 337.6" stroke="#0a3346" stroke-width="7"/>
+<path d="M-35.1 249.5L-47.0 334.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M-118.3 222.5L-158.7 298.4" stroke="#0a3346" stroke-width="7"/>
+<path d="M-138.4 210.6L-185.6 282.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M-157.6 196.7L-211.3 263.8" stroke="#0a3346" stroke-width="7"/>
+<path d="M-175.1 181.3L-234.8 243.1" stroke="#0a3346" stroke-width="7"/>
+<path d="M-226.5 110.5L-303.8 148.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M-235.7 89.1L-316.2 119.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M-243.1 66.5L-326.0 89.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M-248.2 43.8L-332.9 58.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M-248.2 -43.8L-332.9 -58.7" stroke="#0a3346" stroke-width="7"/>
+<path d="M-243.1 -66.5L-326.0 -89.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M-235.7 -89.1L-316.2 -119.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M-226.5 -110.5L-303.8 -148.2" stroke="#0a3346" stroke-width="7"/>
+<path d="M-175.1 -181.3L-234.8 -243.1" stroke="#0a3346" stroke-width="7"/>
+<path d="M-157.6 -196.7L-211.3 -263.8" stroke="#0a3346" stroke-width="7"/>
+<path d="M-138.4 -210.6L-185.6 -282.5" stroke="#0a3346" stroke-width="7"/>
+<path d="M-118.3 -222.5L-158.7 -298.4" stroke="#0a3346" stroke-width="7"/>
+</g>
+<circle r="222" fill="none" stroke="url(#metal)" stroke-width="26"/>
+<circle r="198" fill="#071923"/>
+<circle r="182" fill="none" stroke="#5fe3ff" stroke-width="7" filter="url(#glow)"/>
+<path d="M-115.1 -127.8A172 172 0 0 1 115.1 -127.8L95.0 -105.5A142 142 0 0 0 -95.0 -105.5Z" fill="#1b3a4a" stroke="#6fe6ff" stroke-opacity=".6" stroke-width="2"/>
+<path d="M168.2 -35.8A172 172 0 0 1 53.2 163.6L43.9 135.1A142 142 0 0 0 138.9 -29.5Z" fill="#1b3a4a" stroke="#6fe6ff" stroke-opacity=".6" stroke-width="2"/>
+<path d="M-53.2 163.6A172 172 0 0 1 -168.2 -35.8L-138.9 -29.5A142 142 0 0 0 -43.9 135.1Z" fill="#1b3a4a" stroke="#6fe6ff" stroke-opacity=".6" stroke-width="2"/>
+<g class="pulse"><circle r="215" fill="url(#halo)"/><circle r="112" fill="url(#core)" filter="url(#glow)"/></g></g>
+<text x="64" y="150" font-size="76" font-weight="700" fill="#f2fbff">Wajdi</text>
+<text x="66" y="204" font-size="29" fill="#a9d9e8">I build connected hardware</text><text x="66" y="242" font-size="29" fill="#a9d9e8">and the apps around it.</text></g></svg>
