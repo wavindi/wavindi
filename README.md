@@ -18,4 +18,10 @@ Outside of that, my hobby is ESP32 and IoT: a board on the desk, an app on the p
 
 ### Tools I use
 
+**QA and DevOps**
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b2a3a?style=for-the-badge&logo=githubactions&logoColor=5fe3ff) ![Playwright](https://img.shields.io/badge/Playwright-0b2a3a?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-0b2a3a?style=for-the-badge&logo=pytest&logoColor=5fe3ff) ![Vitest](https://img.shields.io/badge/Vitest-0b2a3a?style=for-the-badge&logo=vitest&logoColor=5fe3ff) ![Caddy](https://img.shields.io/badge/Caddy-0b2a3a?style=for-the-badge&logo=caddy&logoColor=5fe3ff) ![systemd](https://img.shields.io/badge/systemd-0b2a3a?style=for-the-badge&logo=systemd&logoColor=5fe3ff)
+
+**Apps and hardware**
+
 ![ESP32](https://img.shields.io/badge/ESP32-0b2a3a?style=for-the-badge&logo=espressif&logoColor=5fe3ff) ![Arduino](https://img.shields.io/badge/Arduino-0b2a3a?style=for-the-badge&logo=arduino&logoColor=5fe3ff) ![Flutter](https://img.shields.io/badge/Flutter-0b2a3a?style=for-the-badge&logo=flutter&logoColor=5fe3ff) ![Python](https://img.shields.io/badge/Python-0b2a3a?style=for-the-badge&logo=python&logoColor=5fe3ff) ![FastAPI](https://img.shields.io/badge/FastAPI-0b2a3a?style=for-the-badge&logo=fastapi&logoColor=5fe3ff) ![TypeScript](https://img.shields.io/badge/TypeScript-0b2a3a?style=for-the-badge&logo=typescript&logoColor=5fe3ff) ![React Native](https://img.shields.io/badge/React_Native-0b2a3a?style=for-the-badge&logo=react&logoColor=5fe3ff) ![Supabase](https://img.shields.io/badge/Supabase-0b2a3a?style=for-the-badge&logo=supabase&logoColor=5fe3ff)
